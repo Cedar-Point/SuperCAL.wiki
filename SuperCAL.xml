@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SuperCAL>
+  <EGatewayURL>http://simphony:8080/EGateway/EGateway.asmx</EGatewayURL>
+  <EGatewayHostName>simphony</EGatewayHostName>
+  <DomainJoinDomain>ad.contoso.com</DomainJoinDomain>
+  <DomainJoinOU>OU=Micros,DC=ad,DC=contoso,DC=com</DomainJoinOU>
+  <AutoLogonUserName>username</AutoLogonUserName>
+  <AutoLogonPassword>password</AutoLogonPassword>
+  <AutoLogonADDomain>addomain</AutoLogonADDomain>
+</SuperCAL>
