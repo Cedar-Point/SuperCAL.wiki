@@ -6,9 +6,9 @@
 
 2. Open the XML file that was just generated in a text editor and change the settings to match your environment:
 
-![](https://raw.githubusercontent.com/wiki/belowaverage-org/SuperCAL/images/2.PNG)
+![](https://raw.githubusercontent.com/krisdb2009/documentation/master/supercal/XML.png)
 
-3. Re-launch Super CAL and begin:
+3. Re-launch Super CAL and begin (Default PIN is 1234):
 
 ![](https://raw.githubusercontent.com/wiki/belowaverage-org/SuperCAL/images/4.PNG)
 
