@@ -5,6 +5,10 @@ To find these single run actions, you must first double click the center of the 
 # Super CAL Tools:
 ![](https://raw.githubusercontent.com/krisdb2009/documentation/master/supercal/tools.png)
 
+* **IP Configuration**: Allows technician to assign IP addresses to network adapters.
+
+![](https://raw.githubusercontent.com/krisdb2009/documentation/master/supercal/ipv4.png)
+
 # Super CAL Actions:
 
 * **Wipe** (Remove/Keep) CAL
